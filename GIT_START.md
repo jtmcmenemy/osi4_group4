@@ -71,7 +71,7 @@ Type `yes` if it asks about the host fingerprint. You should see `Hi <username>!
 ### 4. Clone the repo via SSH
 
 ```bash
-git clone git@github.com:mcmenemy/osi4_group4.git
+git clone git@github.com:jtmcmenemy/osi4_group4.git
 cd osi4_group4
 ```
 
@@ -133,7 +133,7 @@ Type `yes` if it asks about the host fingerprint. You should see `Hi <username>!
 ### 4. Clone the repo via SSH
 
 ```bash
-git clone git@github.com:mcmenemy/osi4_group4.git
+git clone git@github.com:jtmcmenemy/osi4_group4.git
 cd osi4_group4
 ```
 

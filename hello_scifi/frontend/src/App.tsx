@@ -13,7 +13,7 @@ import { getJson, type MaterialRecord, type References, type TargetWindow } from
 
 const PROJECT_NAME = 'Neuron Nursery'
 
-const REPO_URL = 'https://github.com/mcmenemy/osi4_group4'
+const REPO_URL = 'https://github.com/jtmcmenemy/osi4_group4'
 
 // Tabs after the divider (`secondary`) show how the data is made, not the story.
 const TABS = [
