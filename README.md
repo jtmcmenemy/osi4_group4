@@ -37,7 +37,7 @@ Tabs: **Overview**, **Maps** (survival chart, with more charts under "Advanced m
 ## Quick start
 
 ```bash
-git clone git@github.com:mcmenemy/osi4_group4.git
+git clone git@github.com:jtmcmenemy/osi4_group4.git
 cd osi4_group4/hello_scifi/backend && uv sync && cp .env.example .env   # add your ANTHROPIC_API_KEY to .env
 uv run uvicorn app.main:app --reload --env-file .env                      # API on :8000
 cd ../frontend && npm install && npm run dev                              # app on :5173

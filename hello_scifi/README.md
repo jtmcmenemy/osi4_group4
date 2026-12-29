@@ -172,7 +172,7 @@ Because the site is public, the backend guards against runaway spend: input is c
 The `Dockerfile` builds the React app, then packages it with the FastAPI backend into one image.
 
 1. Push your changes to `main` on GitHub.
-2. In the [Render dashboard](https://dashboard.render.com), choose **New → Web Service** and connect the `mcmenemy/osi4_group4` repo. You'll need to authorize Render's GitHub app for the repo the first time.
+2. In the [Render dashboard](https://dashboard.render.com), choose **New → Web Service** and connect the `jtmcmenemy/osi4_group4` repo. You'll need to authorize Render's GitHub app for the repo the first time.
 3. Fill in the settings:
    - **Root Directory:** `hello_scifi`
    - **Language / Runtime:** Docker (Render detects the `Dockerfile`)
